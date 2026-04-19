@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Life - Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+  <div class="auth-card">
+    <h1>Smart Life</h1>
+    <p>Your personal life assistant</p>
+
+    <input type="email" id="email" placeholder="Email address">
+    <input type="password" id="password" placeholder="Password">
+
+    <button id="loginBtn">Login</button>
+    <button id="signupBtn">Create Account</button>
+
+    <div class="divider">OR</div>
+
+    <button id="googleBtn" class="google-btn">
+      Sign in with Google
+    </button>
+
+    <p id="errorMsg" class="error"></p>
+  </div>
+
+  <script type="module" src="modules/auth.js"></script>
+</body>
+</html>

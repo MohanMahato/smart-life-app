@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Life Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h2>Smart Life</h2>
+    <span id="userName">Loading...</span>
+    <button id="logoutBtn">Logout</button>
+  </nav>
+
+  <main class="dashboard">
+
+    <!-- Today's Plan -->
+    <section class="card" id="routine-section">
+      <h3>Today's Plan</h3>
+      <div id="routine-output">Generating...</div>
+      <button onclick="generateRoutine()">Refresh Plan</button>
+    </section>
+
+    <!-- Expense Tracker -->
+    <section class="card" id="expense-section">
+      <h3>Expense Tracker</h3>
+      <input type="text" id="expName" placeholder="What did you spend on?">
+      <input type="number" id="expAmount" placeholder="Amount (₹)">
+      <button onclick="addExpense()">Add</button>
+      <div id="expense-list"></div>
+      <p id="expense-total"></p>
+    </section>
+
+    <!-- Smart Alerts -->
+    <section class="card" id="alerts-section">
+      <h3>Smart Alerts</h3>
+      <div id="alerts-list">No alerts</div>
+      <button onclick="addAlert()">Add Alert</button>
+    </section>
+
+    <!-- Mood -->
+    <section class="card" id="mood-section">
+      <h3>How are you feeling?</h3>
+      <div class="mood-buttons">
+        <button onclick="setMood('happy')">😊 Happy</button>
+        <button onclick="setMood('tired')">😴 Tired</button>
+        <button onclick="setMood('stressed')">😰 Stressed</button>
+        <button onclick="setMood('focused')">🎯 Focused</button>
+      </div>
+      <div id="mood-suggestion"></div>
+    </section>
+
+    <!-- AI Tips -->
+    <section class="card" id="ai-section">
+      <h3>AI Suggestions</h3>
+      <div id="ai-tips">Analyzing your data...</div>
+    </section>
+
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
